@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="DataVision">
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#2f2a44}
+.float{animation:f 4s ease-in-out infinite}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:g 3s ease-in-out infinite alternate}
+.draw{stroke-dasharray:320;animation:d 3.5s ease-in-out infinite alternate}
+.pulse{transform-box:fill-box;transform-origin:center;animation:p 1.5s ease-in-out infinite}
+.title{animation:t 1.2s ease-out both}
+@keyframes f{50%{transform:translateY(-12px)}}
+@keyframes g{from{transform:scaleY(.55)}to{transform:scaleY(1)}}
+@keyframes d{from{stroke-dashoffset:320}60%,to{stroke-dashoffset:0}}
+@keyframes p{50%{transform:scale(1.5)}}
+@keyframes t{from{opacity:0;transform:translateX(-30px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9e4ff"/><stop offset="1" stop-color="#e6d7ff"/></linearGradient></defs>
+<rect width="1200" height="260" rx="28" fill="url(#g)"/>
+<circle class="float" style="animation-delay:0.0s" cx="70" cy="45" r="16" fill="#fff" opacity=".55"/><circle class="float" style="animation-delay:0.7s" cx="820" cy="55" r="10" fill="#fff" opacity=".55"/><circle class="float" style="animation-delay:1.4s" cx="760" cy="220" r="22" fill="#fff" opacity=".55"/><circle class="float" style="animation-delay:2.0999999999999996s" cx="1160" cy="215" r="14" fill="#fff" opacity=".55"/><circle class="float" style="animation-delay:2.8s" cx="560" cy="35" r="7" fill="#fff" opacity=".55"/><rect class="bar" style="animation-delay:0.0s" x="930" y="155" width="24" height="55" rx="8" fill="#6c63c7" opacity="0.45"/><rect class="bar" style="animation-delay:0.18s" x="968" y="125" width="24" height="85" rx="8" fill="#6c63c7" opacity="0.56"/><rect class="bar" style="animation-delay:0.36s" x="1006" y="140" width="24" height="70" rx="8" fill="#6c63c7" opacity="0.67"/><rect class="bar" style="animation-delay:0.54s" x="1044" y="95" width="24" height="115" rx="8" fill="#6c63c7" opacity="0.78"/><rect class="bar" style="animation-delay:0.72s" x="1082" y="65" width="24" height="145" rx="8" fill="#6c63c7" opacity="0.89"/>
+<g class="title"><text x="70" y="135" font-size="76" font-weight="800">DataVision</text>
+<text x="74" y="182" font-size="26">Des données de ventes aux décisions</text></g>
+</svg>
